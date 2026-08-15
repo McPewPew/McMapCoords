@@ -1,0 +1,5 @@
+## Interface: 11200
+## Title: McMapCoords
+## Notes: Displays player and mouse coordinates on the world map
+## Author: McPewPew
+McMapCoords.lua
